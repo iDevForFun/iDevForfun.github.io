@@ -1,199 +1,122 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Zero Degrees Kelvin</title>
-    <link>https://jasonvella.com/</link>
-    <description>Recent content on Zero Degrees Kelvin</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Mon, 25 May 2026 12:00:00 +1300</lastBuildDate><atom:link href="https://jasonvella.com/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Human-In-The-Loop or Human-In-The-Way?</title>
-      <link>https://jasonvella.com/posts/humaninthelooporhumanintheway/</link>
-      <pubDate>Mon, 25 May 2026 12:00:00 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/humaninthelooporhumanintheway/</guid>
-      
-        <description>&lt;p&gt;The promise of acceleration from AI developer tooling is highly alluring and yet there&amp;rsquo;s this annoying risk of such tooling generating logic that would result in &amp;hellip; uh &amp;hellip; &lt;em&gt;negative&lt;/em&gt; outcomes. The go-to mitigation seems to be an insistence on maintaining human code review stage gates. Someone must be &amp;ldquo;accountable&amp;rdquo; (what does this even mean?) for the quality of the output they didn&amp;rsquo;t output. The so called &lt;em&gt;human-(silver-bullet)-in-the-loop&lt;/em&gt;.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Did We Learn Nothing From SRE?</title>
-      <link>https://jasonvella.com/posts/didwelearnnothingfromsre/</link>
-      <pubDate>Tue, 31 Mar 2026 12:00:00 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/didwelearnnothingfromsre/</guid>
-      
-        <description>&lt;p&gt;It seems fairly common for organisations adopting AI tooling to measure adoption rates, token usage, generated code commits, etc and I must admit my mind boggles. &lt;a href=&#34;https://www.linkedin.com/in/johnwillisatlanta/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;John Willis&lt;/a&gt; recently wrote &lt;a href=&#34;https://www.linkedin.com/pulse/what-deming-would-say-ai-metrics-john-willis-hk5qe/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this excellent post&lt;/a&gt; on the topic and what &lt;a href=&#34;https://en.wikipedia.org/wiki/W._Edwards_Deming&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;W Edwards Deming&lt;/a&gt; might think about this and it got me thinking of the same problem from a different angle. I have to ask the question - &lt;em&gt;&lt;strong&gt;Did we learn nothing from SRE?&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>No, The AI is not learning from you</title>
-      <link>https://jasonvella.com/posts/aiisnotlearningfromyou/</link>
-      <pubDate>Fri, 13 Mar 2026 12:30:00 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/aiisnotlearningfromyou/</guid>
-      
-        <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;I&amp;rsquo;m imparting my knowledge on the bro&amp;rdquo; - &lt;a href=&#34;https://www.imdb.com/title/tt4698684/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hunt for the Wilderpeople (2016)&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;No. The AI is not learning from you. Really it isn&amp;rsquo;t although I hear this often and people are so convinced that this is the case.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>The Economics of AI Agents</title>
-      <link>https://jasonvella.com/posts/economicsofaiagents/</link>
-      <pubDate>Thu, 02 Oct 2025 12:00:57 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/economicsofaiagents/</guid>
-      
-        <description>&lt;p&gt;It may or may not be common knowledge that I have a background in accounting. In a former life I was responsible for running the accounting function of my workplace including taxation, financial reporting, chart of accounts, etc. I loved the accounting and the maths but not so much the job itself which is how I found myself returning to university in my late twenties to study software engineering. I&amp;rsquo;ve always thought this background gives me a slightly different perspective on software engineering as it relates to business. I consider the return on investment (ROI) of every line of code written (even every comment). There needs to be value to the business in what we do otherwise it&amp;rsquo;s just waste. Don&amp;rsquo;t get me wrong, I&amp;rsquo;m an engineer through and through but it&amp;rsquo;s the business that keeps the lights on and ultimately we are bound to that bottom line whether we like it or not.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Scaling Humans with the SDLC</title>
-      <link>https://jasonvella.com/posts/scalinghumanswiththesdlc/</link>
-      <pubDate>Wed, 05 Mar 2025 21:12:42 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/scalinghumanswiththesdlc/</guid>
-      
-        <description>&lt;script&gt;
-
-document.addEventListener(&#39;DOMContentLoaded&#39;, function () {
-
-    const doc = document.documentElement;
-
-    function setMermaidTheme() {
-      
-        const isDarkMode = doc.classList.contains(&#39;theme--dark&#39;);
-        mermaid.initialize({ theme: isDarkMode ? &#39;dark&#39; : &#39;default&#39; });
-        mermaid.contentLoaded();
-    }
-
-    setMermaidTheme();
-
-    const observer = new MutationObserver(setMermaidTheme);
-    observer.observe(doc, { attributes: true, attributeFilter: [&#39;class&#39;] });
-
-});
-
-&lt;/script&gt;
-&lt;p&gt;It&amp;rsquo;s well understood that the vast majority of people turn up to work every day wanting to do a great job and be recognised for their efforts in whatever way grants the dopamine hit we all so desire. If this holds true, then we should also expect that all workplaces, large or small, operate like a well oiled machine yet we know this isn&amp;rsquo;t the case. So what&amp;rsquo;s the happs?&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Swim between the flags</title>
-      <link>https://jasonvella.com/posts/safetyflags/</link>
-      <pubDate>Tue, 24 Sep 2024 21:49:13 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/posts/safetyflags/</guid>
-      
-        <description>&lt;p&gt;If you release software with any reasonable cadence, it&amp;rsquo;s almost inevitable you will end up using a feature flag system of one sort or another. There always comes the time when engineering wants to decouple from the release cycle of the Go To Market (GTM) team and with good reason. The GTM team is slower and more traditional. They want to announce big &amp;ldquo;drops&amp;rdquo; and send out the marching band to showcase all the cool new stuff you can do in a process that can take months to orchestrate whereas we prefer to deploy more frequently in small increments.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Speaking</title>
-      <link>https://jasonvella.com/speaking/</link>
-      <pubDate>Sat, 21 Sep 2024 11:34:13 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/speaking/</guid>
-      
-        <description>&lt;p&gt;Past&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.meetup.com/juniordev-auckland/events/310930384&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;JuniorDev Auckland Meet&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Topic: Software Engineering - The AI Reboot&lt;/li&gt;
-&lt;li&gt;Date: 2025-08-06&lt;/li&gt;
-&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;../assets/slides/JuniorDevMeetup.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slides&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.cloudnativesummit.co/Scaling-Humans-With-the-SDLC-2025.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cloud Native Summit&lt;/a&gt;&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Software Ownership Experience</title>
-      <link>https://jasonvella.com/posts/softwareownershipexperience/</link>
-      <pubDate>Tue, 20 Aug 2024 21:54:02 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/posts/softwareownershipexperience/</guid>
-      
-        <description>&lt;p&gt;When I was a teenager I started saving up for my first vehicle and I remember my dad saying the cost of buying it was the cheapest part of the ownership experience. I had not a clue what he meant but as I grew I understood that the cumulative cost of insurance, maintenance, registration, fuel, etc over the time of ownership often dwarfs the cost of purchase.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>In the defence of performance</title>
-      <link>https://jasonvella.com/posts/defendingperformance/</link>
-      <pubDate>Tue, 21 May 2024 20:53:30 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/posts/defendingperformance/</guid>
-      
-        <description>&lt;p&gt;Defensive programming is a solid practice to adopt and I generally advocate that we do so but we have to be careful we are still getting the value we expect from the practice.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Tech Debt Tetris</title>
-      <link>https://jasonvella.com/posts/techdebttetris/</link>
-      <pubDate>Fri, 29 Mar 2024 19:17:42 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/techdebttetris/</guid>
-      
-        <description>&lt;p&gt;Some time ago I was getting an old gameboy up and running again and found myself enjoying a game of Tetris. It occurred to me that this game is not dissimilar to the concept of technical debt.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Code Crash Investigations</title>
-      <link>https://jasonvella.com/posts/codecrashinvestigations/</link>
-      <pubDate>Mon, 11 Mar 2024 22:59:57 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/codecrashinvestigations/</guid>
-      
-        <description>&lt;p&gt;I&amp;rsquo;m quite a fan of a Canadian documentary series called &lt;a href=&#34;https://en.wikipedia.org/wiki/Mayday_%28Canadian_TV_series%29&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Air Crash Investigations&lt;/a&gt;. The show re-enacts aviation incidents and the investigations that follow. Admittedly, its a little dark, but its absolutely &lt;em&gt;fascinating&lt;/em&gt;. The debris field can be vast and there&amp;rsquo;s often very little left of the aircraft. None the less, the investigators painstakingly piece together the chain of events and sequences of errors that led to a plane falling out of the sky.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>How to Make Your CV Stand Out</title>
-      <link>https://jasonvella.com/posts/makeyourcvstandout/</link>
-      <pubDate>Tue, 28 Nov 2023 22:22:00 +1300</pubDate>
-      
-      <guid>https://jasonvella.com/posts/makeyourcvstandout/</guid>
-      
-        <description>&lt;p&gt;I&amp;rsquo;ve sometimes taken the opportunity to speak on engineering career panels and a question often asked by new engineers or graduates is &amp;lsquo;How do I make my CV stand out?&amp;rsquo; The answers given are often of a similar ilk - write a cover letter, research the company, make sure the employer understands why you&amp;rsquo;re excited about their particular business. Whilst this is great advice, it may or may not make you stand out. What stands out to me is not the same as what stands out to someone else. Hiring managers are people just like you and I, they have biases, preferences, opinions. There is no one-size-fits-all technique to get your CV into the &amp;lsquo;YES&amp;rsquo; pile.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Zero Degrees Kelvin</title>
-      <link>https://jasonvella.com/posts/zerodegreeskelvin/</link>
-      <pubDate>Tue, 13 Jun 2023 22:46:10 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/posts/zerodegreeskelvin/</guid>
-      
-        <description>&lt;p&gt;It seems fitting that the first post should be about the inspiration for its title.&lt;/p&gt;</description>
-      
-    </item>
-    
-    <item>
-      <title>Who Am I?</title>
-      <link>https://jasonvella.com/about/</link>
-      <pubDate>Wed, 26 Apr 2023 22:25:10 +1200</pubDate>
-      
-      <guid>https://jasonvella.com/about/</guid>
-      
-        <description>&lt;p&gt;I am a software professional and leader who often finds myself drawing analogies with the non-software world. I like to use these as a tool to both remember and explain my ideas in non-technical terms which I find helps level the playing field when dealing with audiences with mixed levels of technical knowledge.&lt;/p&gt;</description>
-      
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Zero Degrees Kelvin</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on Zero Degrees Kelvin</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 08 Dec 2026 12:00:00 +1300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Do Better</title>
+				<link>http://localhost:1313/posts/dobetter/</link>
+				<pubDate>Tue, 08 Dec 2026 12:00:00 +1300</pubDate>
+				<guid>http://localhost:1313/posts/dobetter/</guid>
+				<description>&lt;p&gt;Do more! Do faster! &lt;em&gt;Do the AI!&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;It seems to be the driver from leadership these days but I wonder if that&amp;rsquo;s what they really want? In and of itself, using AI isn&amp;rsquo;t an outcome so I suspect what they want is for us to realise the promised increases in productivity and throughput. But there&amp;rsquo;s this pesky little thing called the perverse incentive that I think leadership needs to be acutely aware of. Using AI does not necessarily result in better &lt;em&gt;outcomes&lt;/em&gt;, often quite the opposite. I&amp;rsquo;m seeing a worrying trend where individuals feel oh so more productive yet the overall quality and throughput is declining. So what gives?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Human-In-The-Loop or Human-In-The-Way?</title>
+				<link>http://localhost:1313/posts/humaninthelooporhumanintheway/</link>
+				<pubDate>Mon, 25 May 2026 12:00:00 +1300</pubDate>
+				<guid>http://localhost:1313/posts/humaninthelooporhumanintheway/</guid>
+				<description>&lt;p&gt;The promise of acceleration from AI developer tooling is highly alluring and yet there&amp;rsquo;s this annoying risk of such tooling generating logic that would result in &amp;hellip; uh &amp;hellip; &lt;em&gt;negative&lt;/em&gt; outcomes. The go-to mitigation seems to be an insistence on maintaining human code review stage gates. Someone must be &amp;ldquo;accountable&amp;rdquo; (what does this even mean?) for the quality of the output they didn&amp;rsquo;t output. The so called &lt;em&gt;human-(silver-bullet)-in-the-loop&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Did We Learn Nothing From SRE?</title>
+				<link>http://localhost:1313/posts/didwelearnnothingfromsre/</link>
+				<pubDate>Tue, 31 Mar 2026 12:00:00 +1300</pubDate>
+				<guid>http://localhost:1313/posts/didwelearnnothingfromsre/</guid>
+				<description>&lt;p&gt;It seems fairly common for organisations adopting AI tooling to measure adoption rates, token usage, generated code commits, etc and I must admit my mind boggles. &lt;a href=&#34;https://www.linkedin.com/in/johnwillisatlanta/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;John Willis&lt;/a&gt; recently wrote &lt;a href=&#34;https://www.linkedin.com/pulse/what-deming-would-say-ai-metrics-john-willis-hk5qe/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this excellent post&lt;/a&gt; on the topic and what &lt;a href=&#34;https://en.wikipedia.org/wiki/W._Edwards_Deming&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;W Edwards Deming&lt;/a&gt; might think about this and it got me thinking of the same problem from a different angle. I have to ask the question - &lt;em&gt;&lt;strong&gt;Did we learn nothing from SRE?&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>No, The AI is not learning from you</title>
+				<link>http://localhost:1313/posts/aiisnotlearningfromyou/</link>
+				<pubDate>Fri, 13 Mar 2026 12:30:00 +1300</pubDate>
+				<guid>http://localhost:1313/posts/aiisnotlearningfromyou/</guid>
+				<description>&lt;p&gt;&lt;em&gt;&amp;ldquo;I&amp;rsquo;m imparting my knowledge on the bro&amp;rdquo; - &lt;a href=&#34;https://www.imdb.com/title/tt4698684/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hunt for the Wilderpeople (2016)&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;No. The AI is not learning from you. Really it isn&amp;rsquo;t although I hear this often and people are so convinced that this is the case.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Economics of AI Agents</title>
+				<link>http://localhost:1313/posts/economicsofaiagents/</link>
+				<pubDate>Thu, 02 Oct 2025 12:00:57 +1300</pubDate>
+				<guid>http://localhost:1313/posts/economicsofaiagents/</guid>
+				<description>&lt;p&gt;It may or may not be common knowledge that I have a background in accounting. In a former life I was responsible for running the accounting function of my workplace including taxation, financial reporting, chart of accounts, etc. I loved the accounting and the maths but not so much the job itself which is how I found myself returning to university in my late twenties to study software engineering. I&amp;rsquo;ve always thought this background gives me a slightly different perspective on software engineering as it relates to business. I consider the return on investment (ROI) of every line of code written (even every comment). There needs to be value to the business in what we do otherwise it&amp;rsquo;s just waste. Don&amp;rsquo;t get me wrong, I&amp;rsquo;m an engineer through and through but it&amp;rsquo;s the business that keeps the lights on and ultimately we are bound to that bottom line whether we like it or not.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Scaling Humans with the SDLC</title>
+				<link>http://localhost:1313/posts/scalinghumanswiththesdlc/</link>
+				<pubDate>Wed, 05 Mar 2025 21:12:42 +1300</pubDate>
+				<guid>http://localhost:1313/posts/scalinghumanswiththesdlc/</guid>
+				<description>&lt;script&gt;&#xA;&#xA;document.addEventListener(&#39;DOMContentLoaded&#39;, function () {&#xA;&#xA;    const doc = document.documentElement;&#xA;&#xA;    function setMermaidTheme() {&#xA;      &#xA;        const isDarkMode = doc.classList.contains(&#39;theme--dark&#39;);&#xA;        mermaid.initialize({ theme: isDarkMode ? &#39;dark&#39; : &#39;default&#39; });&#xA;        mermaid.contentLoaded();&#xA;    }&#xA;&#xA;    setMermaidTheme();&#xA;&#xA;    const observer = new MutationObserver(setMermaidTheme);&#xA;    observer.observe(doc, { attributes: true, attributeFilter: [&#39;class&#39;] });&#xA;&#xA;});&#xA;&#xA;&lt;/script&gt;&#xA;&lt;p&gt;It&amp;rsquo;s well understood that the vast majority of people turn up to work every day wanting to do a great job and be recognised for their efforts in whatever way grants the dopamine hit we all so desire. If this holds true, then we should also expect that all workplaces, large or small, operate like a well oiled machine yet we know this isn&amp;rsquo;t the case. So what&amp;rsquo;s the happs?&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Swim between the flags</title>
+				<link>http://localhost:1313/posts/safetyflags/</link>
+				<pubDate>Tue, 24 Sep 2024 21:49:13 +1200</pubDate>
+				<guid>http://localhost:1313/posts/safetyflags/</guid>
+				<description>&lt;p&gt;If you release software with any reasonable cadence, it&amp;rsquo;s almost inevitable you will end up using a feature flag system of one sort or another. There always comes the time when engineering wants to decouple from the release cycle of the Go To Market (GTM) team and with good reason. The GTM team is slower and more traditional. They want to announce big &amp;ldquo;drops&amp;rdquo; and send out the marching band to showcase all the cool new stuff you can do in a process that can take months to orchestrate whereas we prefer to deploy more frequently in small increments.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Speaking</title>
+				<link>http://localhost:1313/speaking/</link>
+				<pubDate>Sat, 21 Sep 2024 11:34:13 +1200</pubDate>
+				<guid>http://localhost:1313/speaking/</guid>
+				<description>&lt;p&gt;Past&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://lnkd.in/p/ehzmvxVa&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hamilton ISG&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: AI Adoption in the Workplace&lt;/li&gt;&#xA;&lt;li&gt;Date: 2026-09-08&lt;/li&gt;&#xA;&lt;li&gt;Location: Hamilton, New Zealand&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;../assets/slides/AIMeetsSecurity.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slides&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.linkedin.com/company/gdg-auckland/posts/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GDG Auckland&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: AI Adoption in the Workplace&lt;/li&gt;&#xA;&lt;li&gt;Date: 2026-07-29&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.meetup.com/juniordev-auckland/events/310930384&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;JuniorDev Auckland Meet&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Software Engineering - The AI Reboot&lt;/li&gt;&#xA;&lt;li&gt;Date: 2025-08-06&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;../assets/slides/JuniorDevMeetup.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slides&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.cloudnativesummit.co/Scaling-Humans-With-the-SDLC-2025.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cloud Native Summit&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Scaling Humans with the SDLC&lt;/li&gt;&#xA;&lt;li&gt;Date: 2025-04-29&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;../assets/slides/ScalingHumanswithTheSDLC-V3.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slides&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://devfest.gdgauckland.nz/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GDG DevFest Auckland&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Swim between the flags - A guide to safe and effective use of feature flags&lt;/li&gt;&#xA;&lt;li&gt;Date: 2024-11-10&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;../assets/slides/SwimBetweenTheFlags.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slides&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://leaddev.com/leaddev-london&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lead Dev London&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Next Steps AMA - The Role of a Principal Engineer&lt;/li&gt;&#xA;&lt;li&gt;Date: 2024-06-12&lt;/li&gt;&#xA;&lt;li&gt;Location: London, UK&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://devfest-auckland.web.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GDG Devfest&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Panel Discussion - Quality Engineering&lt;/li&gt;&#xA;&lt;li&gt;Date: 2023-11-12&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.devday.co.nz/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dev Days 2023&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Panel Discussion - Exploring the Role of AI in Modern Software Development&lt;/li&gt;&#xA;&lt;li&gt;Date: 2023-09-13&lt;/li&gt;&#xA;&lt;li&gt;Location: Auckland, New Zealand&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.codecampwellington.nz/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Code Camp Wellington&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Topic: Code Crash Investigations - Applying techniques from aviation invetsigations to software development&lt;/li&gt;&#xA;&lt;li&gt;Date: 2023-04-15&lt;/li&gt;&#xA;&lt;li&gt;Location: Wellington, New Zealand&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Software Ownership Experience</title>
+				<link>http://localhost:1313/posts/softwareownershipexperience/</link>
+				<pubDate>Tue, 20 Aug 2024 21:54:02 +1200</pubDate>
+				<guid>http://localhost:1313/posts/softwareownershipexperience/</guid>
+				<description>&lt;p&gt;When I was a teenager I started saving up for my first vehicle and I remember my dad saying the cost of buying it was the cheapest part of the ownership experience. I had not a clue what he meant but as I grew I understood that the cumulative cost of insurance, maintenance, registration, fuel, etc over the time of ownership often dwarfs the cost of purchase.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>In the defence of performance</title>
+				<link>http://localhost:1313/posts/defendingperformance/</link>
+				<pubDate>Tue, 21 May 2024 20:53:30 +1200</pubDate>
+				<guid>http://localhost:1313/posts/defendingperformance/</guid>
+				<description>&lt;p&gt;Defensive programming is a solid practice to adopt and I generally advocate that we do so but we have to be careful we are still getting the value we expect from the practice.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tech Debt Tetris</title>
+				<link>http://localhost:1313/posts/techdebttetris/</link>
+				<pubDate>Fri, 29 Mar 2024 19:17:42 +1300</pubDate>
+				<guid>http://localhost:1313/posts/techdebttetris/</guid>
+				<description>&lt;p&gt;Some time ago I was getting an old gameboy up and running again and found myself enjoying a game of Tetris. It occurred to me that this game is not dissimilar to the concept of technical debt.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Code Crash Investigations</title>
+				<link>http://localhost:1313/posts/codecrashinvestigations/</link>
+				<pubDate>Mon, 11 Mar 2024 22:59:57 +1300</pubDate>
+				<guid>http://localhost:1313/posts/codecrashinvestigations/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m quite a fan of a Canadian documentary series called &lt;a href=&#34;https://en.wikipedia.org/wiki/Mayday_%28Canadian_TV_series%29&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Air Crash Investigations&lt;/a&gt;. The show re-enacts aviation incidents and the investigations that follow. Admittedly, its a little dark, but its absolutely &lt;em&gt;fascinating&lt;/em&gt;. The debris field can be vast and there&amp;rsquo;s often very little left of the aircraft. None the less, the investigators painstakingly piece together the chain of events and sequences of errors that led to a plane falling out of the sky.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How to Make Your CV Stand Out</title>
+				<link>http://localhost:1313/posts/makeyourcvstandout/</link>
+				<pubDate>Tue, 28 Nov 2023 22:22:00 +1300</pubDate>
+				<guid>http://localhost:1313/posts/makeyourcvstandout/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;ve sometimes taken the opportunity to speak on engineering career panels and a question often asked by new engineers or graduates is &amp;lsquo;How do I make my CV stand out?&amp;rsquo; The answers given are often of a similar ilk - write a cover letter, research the company, make sure the employer understands why you&amp;rsquo;re excited about their particular business. Whilst this is great advice, it may or may not make you stand out. What stands out to me is not the same as what stands out to someone else. Hiring managers are people just like you and I, they have biases, preferences, opinions. There is no one-size-fits-all technique to get your CV into the &amp;lsquo;YES&amp;rsquo; pile.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Zero Degrees Kelvin</title>
+				<link>http://localhost:1313/posts/zerodegreeskelvin/</link>
+				<pubDate>Tue, 13 Jun 2023 22:46:10 +1200</pubDate>
+				<guid>http://localhost:1313/posts/zerodegreeskelvin/</guid>
+				<description>&lt;p&gt;It seems fitting that the first post should be about the inspiration for its title.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Who Am I?</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Wed, 26 Apr 2023 22:25:10 +1200</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description>&lt;p&gt;I am a software professional and leader who often finds myself drawing analogies with the non-software world. I like to use these as a tool to both remember and explain my ideas in non-technical terms which I find helps level the playing field when dealing with audiences with mixed levels of technical knowledge.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
